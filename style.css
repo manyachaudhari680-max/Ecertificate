@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+.header {
+    background: #9d1c1f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.certificate img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+}
+
+.verify {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.code {
+    font-weight: bold;
+    color: green;
+}
+
+#qr {
+    margin-top: 10px;
+    width: 180px;
+}
